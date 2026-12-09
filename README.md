@@ -1,8 +1,8 @@
 # Hi, I'm Semyon
 
-### Machine Learning · Data Science · Computer Vision
+### Machine Learning · Data Science · Computer Vision · NLP
 
-I build machine learning solutions for tabular data and images, from data collection and exploratory analysis to model training, evaluation, and inference APIs. My work combines predictive modeling, practical data pipelines, and clear explanations of model behavior.
+I build machine learning solutions for tabular data, images, and text, from data collection and exploratory analysis to model training, evaluation, and inference APIs. My work combines predictive modeling, natural language processing, practical data pipelines, and clear explanations of model behavior.
 
 ### What I do
 
@@ -10,6 +10,7 @@ I build machine learning solutions for tabular data and images, from data collec
 - **Machine learning:** build regression and classification models with scikit-learn and CatBoost, compare baselines, and tune hyperparameters.
 - **Computer vision:** prepare image datasets, train compact CNNs, and apply transfer learning and fine-tuning with PyTorch and TensorFlow/Keras.
 - **Embedded vision:** work on face detection and recognition for STM32H7-based hardware.
+- **Natural language processing:** preprocess and tokenize text, train Word2Vec embeddings, and build text classifiers with Dense and bidirectional GRU networks.
 - **Model evaluation:** use group-aware and temporal splits, check for data leakage, analyze errors by segment, and explain predictions with SHAP.
 - **Data pipelines & APIs:** collect and combine web data, automate dataset updates, work with SQL, and serve model predictions through FastAPI.
 
@@ -31,6 +32,8 @@ I build machine learning solutions for tabular data and images, from data collec
 **Visualization & interpretation:** Matplotlib, Seaborn, SHAP  
 **Data collection:** Requests, Beautiful Soup, Playwright
 
+**Text processing:** Word2Vec, word embeddings, text classification, BiGRU
+
 ### Research
 
 Alongside applied projects, I conduct research in machine learning, focusing on approximation theory and regression with limited data. I investigate how sampling strategies and coverage of the feature space affect prediction quality, including errors in sparsely represented regions. My work connects mathematical foundations with reproducible experiments on real datasets.
@@ -48,6 +51,9 @@ A compact PyTorch CNN that estimates whether a text crop is rotated by 180°. In
 
 **[Applied Machine Learning](https://github.com/imnoname/intelligent-data-analysis-ml)**  
 Regression, multiclass classification, and image classification experiments. Covers feature engineering, classical and neural model comparisons, patient-level validation, MobileNetV2 transfer learning, and error analysis.
+
+**[Russian News Classification & Word Embeddings](https://github.com/imnoname/intelligent-data-analysis-ml/blob/main/lr4/lr4_variant6_russian_news_classification.ipynb)**  
+An NLP pipeline for classifying Russian news into 11 topics. Includes text preprocessing, Word2Vec training with skip-gram and negative sampling, and a comparison of a Dense classifier on averaged embeddings with a bidirectional GRU. A separate experiment evaluates the effect of adding a literary corpus to Word2Vec training. Models are trained on GPU with TensorFlow/Keras and evaluated using macro-F1 and per-class metrics.
 
 ---
 
