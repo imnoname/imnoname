@@ -32,7 +32,7 @@ I build machine learning solutions for tabular data, images, and text, from data
 **Visualization & interpretation:** Matplotlib, Seaborn, SHAP  
 **Data collection:** Requests, Beautiful Soup, Playwright
 
-**Text processing:** Word2Vec, word embeddings, text classification, BiGRU
+**Text processing:** Word2Vec, word embeddings, text classification
 
 ### Research
 
